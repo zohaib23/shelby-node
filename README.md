@@ -1,0 +1,2 @@
+# shelby-node
+storage
